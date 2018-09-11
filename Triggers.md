@@ -1,16 +1,16 @@
-Home
+## Home
 
 - `/trigger Home set 1`
 
-Set Home
+## Set Home
 
 - `/trigger SetHome set 1`
 
-Delete Home
+## Delete Home
 
 - `/trigger DelHome set 1`
 
-Teleport to Player
+## Teleport to Player
 - must set the uuid for player to teleport to
 
 - `/trigger Teleport set 1`
