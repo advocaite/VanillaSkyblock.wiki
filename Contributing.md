@@ -1,7 +1,11 @@
 Want to Contribute?
+
  Well you can, github is where we handle issues and development.
+
  We have a testing server setup.
+
  label your issue please for example:
+
  - [bug] title
  - [request] title
  - [contribute] title
