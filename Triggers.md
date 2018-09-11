@@ -11,8 +11,8 @@
 - `/trigger DelHome set 1`
 
 ## Teleport to Player
-- must set the uuid for player to teleport to
-- request is sent and other player must accept
+- Player must set the uuid for player to teleport to
+- Request is sent and other player must accept it.
 - `/trigger Teleport set 1`
 
 ## Payment system
@@ -21,3 +21,15 @@
 - `/trigger payAmount set 100`    _100 is amount to pay_
 - Once amount is set, player must set uuid of player they want to pay
 - `/trigger pay set 1`    _1 is amount to pay_
+
+## Spawn Teleport
+
+- `/trigger Spawn set 1`
+
+## Market Teleport
+
+- `/trigger Market set 1
+
+## Passive Mob Zone
+
+- `/trigger Passive set 1`
