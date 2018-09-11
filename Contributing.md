@@ -6,6 +6,8 @@ Want to Contribute?
  - [request] title
  - [contribute] title
  
-You can create pull request but please make sure there is detailed info on commit
+You can create pull request but please make sure there is detailed info on commit.
+
  We really want ideas and more advancements finished lots of rewards some hidden :100: 
+
  Just make sure any contribution comes through github.
