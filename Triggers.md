@@ -28,7 +28,7 @@
 
 ## Market Teleport
 
-- `/trigger Market set 1
+- `/trigger Market set 1`
 
 ## Passive Mob Zone
 
