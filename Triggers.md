@@ -33,3 +33,25 @@
 ## Passive Mob Zone
 
 - `/trigger Passive set 1`
+
+## Vanilla Kits
+
+- `/trigger kit.food set 1`
+
+## Vanilla Lotto
+
+- `/trigger lotto.buy set 1`
+
+## Vanilla Chest Keys
+
+- Note summon chest at island as it unsafe anywhere else.
+### Vote key
+- `/trigger VoteKey set 1`
+### Common key
+- `/trigger CommonKey set 1`
+### Rare key
+- `/trigger RareKey set 1`
+### Legendary key
+- `/trigger LegendayKey set 1`
+### Chest of Keys key
+- `/trigger KeyKey set 1`
