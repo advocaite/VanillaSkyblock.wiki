@@ -4,4 +4,4 @@
 
 [Vote 3](https://www.planetminecraft.com/server/vanilla-skyblock-4195087/vote/)
 
-[Vote 4](https://minecraftservers.org/server/514444)
+[Vote 4](https://minecraftservers.org/vote/514444)
